@@ -1,0 +1,39 @@
+=== check_dressed.py cert/a ===
+50 blocks, 147871 moments, 78845 independent,
+T [0.245,0.319] mu [-1,0] a = -176/4096 kappa <= 1.183550 1.243560 1.263054 1.269478 residual 4.7e-04 margin 0.00421
+T [0.245,0.319] mu [-inf,-1] a = -176/4096 kappa <= 1.167539 1.202652 residual 4.0e-04 margin 0.08023
+T [0.245,0.319] mu [0.5,0.85] a = -176/4096 kappa <= 1.242767 1.245603 1.241050 1.243779 residual 2.3e-04 margin 0.00217
+T [0.245,0.319] mu [0.85,1.15] a = -176/4096 kappa <= 1.246598 1.245220 1.243057 1.241840 residual 6.0e-04 margin 0.00117
+T [0.245,0.319] mu [0,0.5] a = -176/4096 kappa <= 1.234402 1.242816 1.233426 1.241202 residual 4.0e-04 margin 0.00495
+T [0.245,0.319] mu [1.15,1.45] a = -176/4096 kappa <= 1.244593 1.237225 1.237861 1.231171 residual 2.0e-04 margin 0.00318
+T [0.245,0.319] mu [1.45,1.85] a = -176/4096 kappa <= 1.236470 1.218023 1.226006 1.209572 residual 2.5e-04 margin 0.01130
+T [0.245,0.319] mu [1.85,2.5] a = -176/4096 kappa <= 1.219006 1.177453 1.204749 1.168360 residual 4.2e-04 margin 0.02876
+T [0.245,0.319] mu [2.5,3.25] a = -176/4096 kappa <= 1.175151 1.130248 1.160260 1.121226 residual 4.6e-04 margin 0.07262
+T [0.245,0.319] mu [3.25,4] a = -176/4096 kappa <= 1.117968 1.098259 1.104272 1.086142 residual 5.2e-04 margin 0.12980
+angular part: N <= 6.944 for |a| = 176/4096, allowed 9.963
+ACCEPTED: 0 < kappa(T,mu) <= 16 T/(pi lambda) for all mu and 0.245 <= T <= 0.319, lambda >= 1.000943; decay exponent at least lambda/4 >= 0.250235 there
+for T >= 0.319, with a = 0, kappa = 16/pi^2 and q = 0.319 pi/8 (operator inequality, see the text): at least 0.319 pi/4 >= 0.250542
+
+=== check_field.py cert/c cert/d ===
+50 blocks, 295335 moments, 212568 independent,
+'f_low.npz' T [0.245,0.319] vertices (1,-3) unbounded [(-1, 0), (0, -1)] both spins alike a = -176/4096 kappa <= 1.239896 1.293762 residual 1.2e-03 margin 0.00787
+'f_s1.npz' T [0.245,0.319] vertices (1,-3) (2,-2) unbounded [] both spins alike a = -176/4096 kappa <= 1.220563 1.223715 1.235535 1.236396 residual 1.9e-03 margin 0.01224
+'f_s2.npz' T [0.245,0.319] vertices (2,-2) (2.5,-1.5) unbounded [] both spins alike a = -176/4096 kappa <= 1.236073 1.236834 1.243731 1.243477 residual 1.9e-03 margin 0.00404
+'f_s3.npz' T [0.245,0.319] vertices (2.5,-1.5) (2.92,-1.08) unbounded [] both spins alike a = -176/4096 kappa <= 1.242925 1.241694 1.246061 1.244758 residual 3.3e-04 margin 0.00171
+'f_s4.npz' T [0.245,0.319] vertices (2.92,-1.08) (3.15,-0.85) unbounded [] both spins alike a = -176/4096 kappa <= 1.246984 1.244244 1.245725 1.242991 residual 7.0e-04 margin 0.00079
+'f_s5.npz' T [0.245,0.319] vertices (3.15,-0.85) (3.45,-0.55) unbounded [] both spins alike a = -176/4096 kappa <= 1.246503 1.241129 1.238893 1.234247 residual 3.6e-04 margin 0.00127
+'f_s6.npz' T [0.245,0.319] vertices (3.45,-0.55) (3.85,-0.15) unbounded [] both spins alike a = -176/4096 kappa <= 1.241691 1.234755 1.223875 1.218543 residual 2.1e-03 margin 0.00608
+'f_s7.npz' T [0.245,0.319] vertices (3.85,-0.15) (4.5,0.5) unbounded [] both spins alike a = -176/4096 kappa <= 1.231642 1.216439 1.189573 1.181978 residual 3.6e-03 margin 0.01613
+'f_s8.npz' T [0.245,0.319] vertices (4.5,0.5) (5.25,1.25) unbounded [] both spins alike a = -176/4096 kappa <= 1.189291 1.175889 1.146596 1.139408 residual 2.7e-03 margin 0.05848
+'f_s9.npz' T [0.245,0.319] vertices (5.25,1.25) (6,2) unbounded [] both spins alike a = -176/4096 kappa <= 1.132914 1.120736 1.116317 1.105451 residual 3.5e-03 margin 0.11486
+46 blocks, 30827 moments, 23602 independent,
+'f_q1.npz' T [0.245,0.319] vertices (1,-2) unbounded [(1, 0), (0, -1)]  a = -176/4096 kappa <= 1.148802 1.142458 residual 1.6e-03 margin 0.09897
+'f_q2.npz' T [0.245,0.319] vertices (2,-1) unbounded [(1, 0), (0, -1)]  a = -176/4096 kappa <= 1.219577 1.200365 residual 2.2e-03 margin 0.02819
+'f_q3.npz' T [0.245,0.319] vertices (3,0) unbounded [(1, 0), (0, -1)]  a = -176/4096 kappa <= 1.176371 1.162286 residual 3.4e-03 margin 0.07140
+'f_q4.npz' T [0.245,0.319] vertices (4,1) unbounded [(1, 0), (0, -1)]  a = -176/4096 kappa <= 1.105056 1.098397 residual 3.9e-03 margin 0.14271
+'f_q5.npz' T [0.245,0.319] vertices (5,2) unbounded [(1, 0), (0, -1)]  a = -176/4096 kappa <= 1.053531 1.050553 residual 5.1e-03 margin 0.19424
+angular part: N <= 6.944 for |a| = 176/4096, allowed 9.969
+ACCEPTED: 0 < kappa(T,mu) <= 16 T/(pi lambda) for all mu_up, mu_down and 0.245 <= T <= 0.319, lambda >= 1.000634; decay exponent at least lambda/4 >= 0.250158 there
+for T >= 0.319, with a = 0, kappa = 16/pi^2 and q = 0.319 pi/8 (operator inequality, see the text): at least 0.319 pi/4 >= 0.250542
+
+SUMMARY_JSON: {"U": 8, "block": "H6", "dressed_T1": "0.245", "dressed_T2": "0.319", "dressed_a": "-176/4096", "dressed_angular_N_up": "6.944", "dressed_angular_allowed_dn": "9.963", "dressed_eta_highT_dn": "0.250542", "dressed_eta_strip_dn": "0.250235", "dressed_files": 10, "dressed_lambda_dn": "1.000943", "dressed_max_kappa_up": "1.269478", "dressed_max_residual": "6.0e-04", "ensemble_scope": "grand_canonical,grand_canonical_field,fixed_N,every_sector_Nup_Ndown", "field_T1": "0.245", "field_T2": "0.319", "field_a": "-176/4096", "field_angular_N_up": "6.944", "field_angular_allowed_dn": "9.969", "field_eta_highT_dn": "0.250542", "field_eta_strip_dn": "0.250158", "field_files": 15, "field_lambda_dn": "1.000634", "field_max_kappa_up": "1.293762", "field_max_residual": "5.1e-03", "problem": "PC-004354"}

@@ -1,0 +1,26 @@
+Licensing summary for this repository:
+
+- Code (`*.py`, `*.sh`, `*.cpp`): Apache License, Version 2.0
+  (http://www.apache.org/licenses/LICENSE-2.0).
+- Text, proofs, logs, and certificate data (`*.md`, `*.txt`, `*.json`, `*.npz`, `*.jsonl`):
+  Creative Commons Attribution 4.0 International (CC BY 4.0,
+  https://creativecommons.org/licenses/by/4.0/).
+
+Attribution and lineage:
+
+This work builds directly on and strengthens the published Physics Commons
+PC-4354 (H6) solutions:
+- Issue #5393 (Feng-Yuan Kuang, repository fykuang02/PC-4354-H6, commit 482a2b58b692):
+  isotropic logarithmic rotation, radial/angular split, heat-flow exponential moment
+  bound, and high-temperature operator inequality kappa = 16/pi^2.
+- Issue #5449 (Feng-Yuan Kuang): 8-site spectral-moment bound T >= 0.284703.
+- Issue #6249 (Jiewen Wang, repository wjw12/openrsi-hubbard-public, folder
+  H06-pair-decay-temperature): dressed two-body local rotation B_0, angular norm
+  checker angular.py, exact integer/rational checkers check_dressed.py and
+  check_field.py, matrix energy-entropy certificates, compactness proof for fixed N
+  and every fixed sector (N_up, N_down), and balanced.md.
+- Issue #6492 (Feng-Yuan Kuang): T = 0 affine interpolation to T >= 0.24983 for
+  |N_up - N_down| <= epsilon L^2, and cutoff-boundary observation for w_tilde_i.
+
+Copies/adaptations of check_dressed.py, check_field.py, angular.py, balanced.md,
+and base search modules from #6249 retain full attribution to their author.
